@@ -14,11 +14,8 @@
 
 ```json deno.json
 {
-  "imports": {
-    "@nashaddams/lint-plugin": "jsr:@nashaddams/lint-plugin"
-  },
   "lint": {
-    "plugins": ["@nashaddams/lint-plugin"]
+    "plugins": ["jsr:@nashaddams/lint-plugin"]
   }
 }
 ```
@@ -28,6 +25,7 @@
 ```json
 {
   "lint": {
+    "plugins": ["jsr:@nashaddams/lint-plugin"],
     "rules": {
       "exclude": ["lint-plugin/no-missing-try-catch"]
     }
@@ -39,11 +37,8 @@ Alternatively, each rule can be imported individually, e.g.:
 
 ```json
 {
-  "imports": {
-    "@nashaddams/lint-plugin/no-missing-await": "jsr:@nashaddams/lint-plugin/no-missing-await"
-  },
   "lint": {
-    "plugins": ["@nashaddams/lint-plugin/no-missing-await"]
+    "plugins": ["jsr:@nashaddams/lint-plugin/no-missing-await"]
   }
 }
 ```
